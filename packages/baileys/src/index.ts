@@ -32,3 +32,4 @@ console.log([
 '\x1b[38;5;245m    forked by ghazx • based on Baileys\x1b[0m',
 ''
 ].join('\n'))
+export * from './ghazx'
